@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>ComunicaIA</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header class="cabecalho">
+      <h1>ComunicaIA</h1>
+
+      <p>
+        Seu assistente inteligente para comunicação corporativa.
+      </p>
+    </header>
+
+    <form id="formulario">
+
+      <div class="campo">
+        <label for="tipo">Tipo de comunicação</label>
+
+        <select id="tipo" required>
+          <option value="">Selecione uma opção</option>
+          <option value="E-mail corporativo">E-mail corporativo</option>
+          <option value="Comunicado interno">Comunicado interno</option>
+          <option value="Aviso institucional">Aviso institucional</option>
+          <option value="Mensagem para WhatsApp corporativo">
+            WhatsApp corporativo
+          </option>
+          <option value="Resumo de reunião">Resumo de reunião</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="publico">Público-alvo</label>
+
+        <input
+          id="publico"
+          type="text"
+          placeholder="Ex.: todos os colaboradores"
+          required
+        >
+      </div>
+
+      <div class="campo">
+        <label for="objetivo">Objetivo da mensagem</label>
+
+        <textarea
+          id="objetivo"
+          placeholder="Ex.: informar uma mudança no horário da reunião"
+          required
+        ></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="informacoes">
+          Informações obrigatórias
+        </label>
+
+        <textarea
+          id="informacoes"
+          placeholder="Ex.: sexta-feira, às 14h, sala 3"
+          required
+        ></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="tom">Tom de voz</label>
+
+        <select id="tom" required>
+          <option value="">Selecione uma opção</option>
+          <option value="Formal">Formal</option>
+          <option value="Profissional">Profissional</option>
+          <option value="Cordial">Cordial</option>
+          <option value="Motivacional">Motivacional</option>
+          <option value="Informativo">Informativo</option>
+          <option value="Técnico">Técnico</option>
+          <option value="Descontraído">Descontraído</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="limite">Limite de palavras</label>
+
+        <input
+          id="limite"
+          type="number"
+          min="30"
+          max="500"
+          value="200"
+        >
+      </div>
+
+      <button type="submit">
+        Gerar comunicação
+      </button>
+
+    </form>
+
+    <section class="resultado">
+      <h2>Texto gerado</h2>
+
+      <p id="mensagemResultado">
+        A comunicação gerada aparecerá aqui.
+      </p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

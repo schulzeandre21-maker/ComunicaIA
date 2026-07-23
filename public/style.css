@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #eef2f7;
+}
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.cabecalho {
+  padding: 25px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4338ca, #2563eb);
+}
+
+.cabecalho h1{
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.cabecalho p{
+    font-size: 1rem;
+}
+
+form {
+  padding: 24px;
+}
+
+.campo{
+    margin-bottom:16px;
+}
+
+.campo label{
+    font-size: .95rem;
+    font-weight:600;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding:12px;
+font-size:16px;
+
+  font: inherit;
+  color: #1f2937;
+  background: #ffffff;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+}
+
+.campo textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  border-color: #4338ca;
+  box-shadow: 0 0 0 3px rgba(67, 56, 202, 0.15);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+
+  background: #4338ca;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3730a3;
+  transform: translateY(-1px);
+}
+
+.resultado {
+  margin: 0 32px 32px;
+  padding: 24px;
+
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #4338ca;
+  border-radius: 12px;
+}
+
+.resultado h2 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.resultado p {
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .cabecalho {
+    padding: 30px 20px;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.9rem;
+  }
+
+  form {
+    padding: 24px 20px;
+  }
+
+  .resultado {
+    margin: 0 20px 24px;
+  }
+  
+  button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+  transform: none;
+}
+}
